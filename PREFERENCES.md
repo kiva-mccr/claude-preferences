@@ -1,8 +1,6 @@
 # Kiva's preferences for Claude
 
-Last updated: 2026-11-26 - scanned: p2p-script-studio, Word-Tierlister, Diamagnetic-Gyro-Handheld,
-Electrostatic-Motor-Controller-UI, FSO-PCB, Automated-Lens-Parameter-System, Linear-Circuits-2-Calculator,
-FreeSpaceQR, Optical-Mounts, kivamccrxyz, Toggle-PC
+Last updated: 2026-11-29 - scanned: p2p-script-studio
 
 How to read this: each bullet is a preference seen in Kiva's repos, with the repos it came from in brackets.
 A project's own CLAUDE.md wins over this file where they differ.
@@ -21,6 +19,11 @@ A project's own CLAUDE.md wins over this file where they differ.
   built if a session runs out. [p2p-script-studio, Word-Tierlister]
 - Ask before changing a decision already settled; keep settled, shelved and archived decisions in the roadmap's
   "Decisions" section. [p2p-script-studio, Word-Tierlister]
+- When a new request clashes with a settled decision or guardrail (a sign-in, a new platform), log it in the roadmap
+  as planned, spell out which decisions it would change "for Kiva to decide", and wait; a vague request is logged
+  with the questions to agree, then a mock-up, before anything is built. [p2p-script-studio]
+- Kiva shelves steps rather than deleting them: mark them shelved in the roadmap with the date and keep the ID.
+  [p2p-script-studio, Word-Tierlister]
 - Finish a step with: tests passing, roadmap ticked, README (and developer docs) updated in the same commit, and a
   short summary that says plainly what was verified and what was only simulated or never seen for real.
   [p2p-script-studio, Word-Tierlister]
@@ -49,6 +52,8 @@ A project's own CLAUDE.md wins over this file where they differ.
   short, tasteful animations that never block input. [Word-Tierlister]
 - Check UI at a small laptop screen and a large monitor; take screenshots of every changed screen plus odd states
   (empty, long text, error). [p2p-script-studio, Word-Tierlister]
+- Every change a user makes, including restoring older content, is an ordinary undoable edit (Undo and Ctrl+Z)
+  that never loses the current text. [p2p-script-studio]
 - Keys and labels come from one place (a key map), never hard-coded in hints, buttons or menus. [Word-Tierlister]
 
 ## Code style
@@ -129,7 +134,8 @@ A project's own CLAUDE.md wins over this file where they differ.
 
 ## Changed this week
 
-- First run: the document was created from all eleven repos.
+- Nothing contradicted. Added: log requests that clash with settled decisions for Kiva to decide; shelve rather
+  than delete steps; every change is an undoable edit (all from p2p-script-studio's roadmap, 2026-11-22 to 11-25).
 
 ## Open questions
 
@@ -139,3 +145,6 @@ A project's own CLAUDE.md wins over this file where they differ.
   .ipynb_checkpoints, KiCad backup zips). Should Claude add .gitignore entries for these, or keep them?
 - Hardware repos have no CLAUDE.md, tests or checklist. Should the software workflow (roadmap, mock-ups first,
   notes beside files) apply to them too?
+- p2p-script-studio's planned mobile version (AP-68) would need cloud sign-ins (GitHub, Google Drive, OneDrive),
+  against "no server, no sign-in, desktop only". If Kiva approves it, should "no sign-in" stay a general preference
+  or become p2p's desktop version only?
