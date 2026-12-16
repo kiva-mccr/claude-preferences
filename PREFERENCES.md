@@ -128,7 +128,8 @@ A project's own CLAUDE.md wins over this file where they differ.
 ## Per-project notes
 
 - p2p-script-studio: scripts never go in the repo; files in `.studio/` are written once and never edited; the
-  security rules (CSP, untrusted script files) are in its CLAUDE.md.
+  security rules (CSP, untrusted script files) are in its CLAUDE.md. Kiva closed the shared-preferences pointer PR
+  (#374) unmerged on 2026-12-16: do not open another pointer PR there.
 - Word-Tierlister: `tierlist.py` stays at the top; build the release zip with `tools/check_release.py`, never by
   hand; the repo must stay public.
 
